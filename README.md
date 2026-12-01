@@ -447,7 +447,6 @@ Com `--modelar`, a CLI termina com um relatório por tabela esperada (`OK`, `AUS
 | `HF_DATASET_REPO` | Idem | — | Dataset privado `<usuario>/<nome>` com as Coletas |
 | `HF_DATASET_REPO_PUBLICACAO` | Não | `HF_DATASET_REPO` | Dataset separado só para o dashboard ([ADR 0036](docs/adr/0036-dashboard-no-streamlit-cloud-com-silver-e-gold-baixados-do-hugging-face.md)) |
 | `HF_DATASET_REVISAO` | Não | `main` | Tag ou commit que o dashboard mostra, em vez da Coleta vigente |
-| `APP_PASSWORD` | Obrigatória fora do `localhost` | — | Senha do dashboard publicado ([ADR 0037](docs/adr/0037-dashboard-exige-senha-no-proprio-app.md)) |
 | `JANELA_ALERTA_NEGATIVIDADE_DIAS` | Não | `7` | Janela (dias) da comparação do Radar de crise |
 | `S3_BUCKET`, `S3_BASE_PREFIX`, `S3_*_PREFIX` | Só em cloud | — / `bronze/` `silver/` `gold/` | Bucket e prefixos da Lambda rebuild (lidas pelo handler, não por `settings.py`) |
 

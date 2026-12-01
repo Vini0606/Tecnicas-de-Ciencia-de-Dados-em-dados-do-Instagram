@@ -64,10 +64,8 @@ O dashboard lê `data/silver` e `data/gold`, que não vão para o git. Em um dep
 
 1. **Publicar** (de quem rodou a Coleta), com `HF_TOKEN` (escrita) e `HF_DATASET_REPO` no `.env`: `coleta.py publicar <pasta>` (mostra o plano) e depois `... --yes` (envia).
 2. **No Streamlit Cloud:** entrypoint `dashboard/app.py`; em *Settings > Secrets* adicione
-   `HF_TOKEN = "<token>"`, `HF_DATASET_REPO = "<usuario>/<nome>"` e
-   `APP_PASSWORD = "<senha longa>"` (o app pede essa senha; sem ela, fora do `localhost`, ele fica
-   **bloqueado**, [ADR 0037](adr/0037-dashboard-exige-senha-no-proprio-app.md)). Em *Share*, restrinja os visualizadores (há
-   comentários de terceiros nos dados). Depois, *Reboot*.
+   `HF_TOKEN = "<token>"` e `HF_DATASET_REPO = "<usuario>/<nome>"`. O app é público e não pede senha
+   ([ADR 0050](adr/0050-dashboard-publico-sem-senha-para-portfolio.md)): em *Share*, deixe-o como público. Depois, *Reboot*.
 3. **Trocar de Coleta:** publique a nova (vira a `main`) e reinicie o app. Para mostrar uma Coleta antiga sem mexer na `main`,
    defina `HF_DATASET_REVISAO = "<tag ou commit>"` nos Secrets.
 
