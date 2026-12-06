@@ -7,6 +7,10 @@
 **Autor:** Vinícius de Paula R. Carvalho
 **Trabalho de Conclusão de Curso** — Ciência de Dados e Inteligência Artificial, IESB
 
+**Resultado central: o volume da reação não indica aprovação.** Em 71 dias da campanha de 2026 (26 governadores, 8.488 publicações e 75.634 comentários), as publicações do *feed* que se destacam do corpo da distribuição têm 16,6% de comentários negativos, contra 9,0% no corpo. A diferença aparece em 17 dos 19 perfis comparáveis e se mantém retirando qualquer perfil. A métrica de engajamento positivo qualificado proposta no trabalho reordenou 19 dos 24 perfis em relação ao engajamento bruto.
+
+O trabalho entrega uma ferramenta de apoio à decisão para assessorias políticas: o que produzir, o que amplificar e o que abandonar. O texto completo, com método, resultados e limites, está em [`reports/academic/`](reports/academic/).
+
 Pipeline de dados em **arquitetura Medallion sobre Delta Lake** que coleta os perfis de Instagram dos governadores do Brasil via [Apify](https://apify.com), grava o dado bruto fiel (Bronze), limpa e conforma (Silver), agrega e modela (Gold), versiona cada **Coleta** como um commit num dataset privado do Hugging Face e serve um dashboard Streamlit. Extração e modelagem pesada rodam localmente; a nuvem (AWS) só reconstrói uma Coleta a partir do Hugging Face.
 
 A metodologia híbrida de NLP (sentimento + tópicos + clusterização) e os resultados do TCC estão em [`docs/pesquisa.md`](docs/pesquisa.md). Este README é sobre a engenharia: o que acontece com o dado em cada camada e entre elas.
